@@ -1,0 +1,44 @@
+Package: gda-teams-common
+Architecture: all
+Version: 0.2.1
+Multi-Arch: foreign
+Priority: optional
+Section: admin
+Maintainer: GDA Teams <frank-bot07@users.noreply.github.com>
+Installed-Size: 3
+Replaces: gda-teams-server
+Filename: pool/main/g/gda-teams-common/gda-teams-common_0.2.1_all.deb
+Size: 2760
+MD5sum: 78245228876591010c3a46b59fde7150
+SHA1: c1a4eecaa223723efa86013277af395d325565cf
+SHA256: 9bde69876604008c28719a9ecf9bd8dfd7da725288baf5fa3960aaa99b111eeb
+SHA512: 57c3a4927eef1bf28371bdd1b3e2ad9fe9face318f674d95f86e7a9494d5dc1f0b822a68a3c24cf3ddd9e9866bcc1f0070c08ee72c05db9fe9da58fe7a68d0be
+Homepage: https://github.com/frank-bot07/garner-agent-teams-releases
+Description: GDA Teams apt repository: its source and signing key
+ Adds the GDA Teams apt repository (/etc/apt/sources.list.d/gda-teams.sources),
+ checked against its own key (/etc/apt/keyrings/gda-teams.gpg), so apt and the Software
+ Updater offer new versions of gda-teams-server and gda-teams-desktop.
+ Installs nothing else. Purge it to remove the repository.
+
+Package: gda-teams-server
+Architecture: amd64
+Version: 0.2.1
+Priority: optional
+Section: net
+Maintainer: GDA Teams <frank-bot07@users.noreply.github.com>
+Installed-Size: 135515
+Depends: bubblewrap, systemd (>= 250), openssl, gpgv, gda-teams-common
+Recommends: apparmor
+Filename: pool/main/g/gda-teams-server/gda-teams-server_0.2.1_amd64.deb
+Size: 33677076
+MD5sum: 4843a15d231f5051bd1d83ec41dea8a3
+SHA1: 003b8cd64fff45e81a15010104fa1580855451fa
+SHA256: 54554f88a1ef8335e234c6feabcf700b47ef518c39564e8b4c62228656b2829a
+SHA512: eee2df7c5c40cc777c4630cda618c5e9dadb49180c4b9f0a7015c83192ddc0debe1ecafb35411dcfa96ca02a4bb284d53f0fc95834a8f652bd503f87128e913b
+Homepage: https://github.com/frank-bot07/garner-agent-teams-releases
+Description: GDA Teams server: teams of AI agents, each in its own workspace
+ Runs GDA Teams as a systemd service (gda-teams.service) on 127.0.0.1:47120.
+ Every agent works inside a bubblewrap sandbox; secrets are encrypted with
+ a systemd credential sealed to this machine. Ships its own Node.js.
+ Updates never install on their own: App Settings says when one is out.
+

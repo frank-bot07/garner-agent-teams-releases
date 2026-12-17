@@ -1,0 +1,20 @@
+Architectures: amd64
+Codename: stable
+Components: main
+Date: Thu, 17 Dec 2026 07:36:26 UTC
+Valid-Until: Wed, 17 Mar 2027 07:36:26 UTC
+Label: GDA Teams
+Origin: GDA Teams
+Suite: stable
+MD5Sum:
+ ffbd4b7ba6bddc729de4b0917d67dc3f             2126 main/binary-amd64/Packages
+ e25426d0392d4d03d4750d2e7d975504             1115 main/binary-amd64/Packages.gz
+SHA1:
+ 7208c0d19fa81537bdadc2cd64e87a90d57b2af2             2126 main/binary-amd64/Packages
+ cb16bf002b63d60c5b6aee9e68c7a4c36d2a3fb3             1115 main/binary-amd64/Packages.gz
+SHA256:
+ 5c45fb2e611b753a1214cf3a40d0530bb2bcd7ed51701c72773c7f5baeb76df4             2126 main/binary-amd64/Packages
+ 3efb86937107d055191817a8506a7a6ceced741a7fc8ffb73f3fbc4c89a29321             1115 main/binary-amd64/Packages.gz
+SHA512:
+ 7019f69ac2b91ebad5430874e547928b82ec3e9dd259f4e08bf766074a04d4df1e22ca79798d11b67e75de7531aade9161f4a87e0d2ae4786c327c6507905839             2126 main/binary-amd64/Packages
+ 87802f1a65cf50d642c6a7c2fc3df191a446c67e991178b8787f2d2b5dac50ea025f943703e0a5cbb9544260c18c321442775981c822e46ec7a08b149913ae7b             1115 main/binary-amd64/Packages.gz
