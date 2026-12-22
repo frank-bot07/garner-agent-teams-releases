@@ -6,6 +6,7 @@
 58a3fb207f0abd89565a81f783e0d5e4b0555aa75544d68878b9fa7abbba4fe9  pool/main/g/gda-teams-common/gda-teams-common_0.2.6_all.deb
 efbba8d59d1f22abe25d256963969ccdbe532549ac9c9a32e87e0a268ce47dfc  pool/main/g/gda-teams-common/gda-teams-common_0.2.7_all.deb
 4ff3bc00a6f0cfbe208e1225fe2a962f846ed87cd2cf31c18aa1d617cc5a2121  pool/main/g/gda-teams-common/gda-teams-common_0.2.8_all.deb
+7de30dfac549559f42539c3c0e2fc14ba25d32565010207ddff24d4afbba21ba  pool/main/g/gda-teams-common/gda-teams-common_0.2.9_all.deb
 54554f88a1ef8335e234c6feabcf700b47ef518c39564e8b4c62228656b2829a  pool/main/g/gda-teams-server/gda-teams-server_0.2.1_amd64.deb
 bb1e42a214169220d4f737ce5cc17fcb346c0d447f5e3d9f378dbe7560919f36  pool/main/g/gda-teams-server/gda-teams-server_0.2.2_amd64.deb
 6ef428ff1dcf0d78c52a7d81adf9781118afc27b99e5829ebaafc00119d633fa  pool/main/g/gda-teams-server/gda-teams-server_0.2.3_amd64.deb
@@ -14,3 +15,4 @@ bb1e42a214169220d4f737ce5cc17fcb346c0d447f5e3d9f378dbe7560919f36  pool/main/g/gd
 45c00efbca266f133772fe0bc392b5784b6e25ea9c83e9a490ba464f199a43c0  pool/main/g/gda-teams-server/gda-teams-server_0.2.6_amd64.deb
 0f2c11564867be7972dc380c13ce8534fcf13f6d3c1528f019168248524eb2c1  pool/main/g/gda-teams-server/gda-teams-server_0.2.7_amd64.deb
 952f4cb22bdfa9d85b396c2990de7aa6c636dbceb349f783aaf10429cfb7a0f4  pool/main/g/gda-teams-server/gda-teams-server_0.2.8_amd64.deb
+9249a55f4ee68ba712a4e6c2564a0e15327bdf4294a3885c558d0d852a9c0902  pool/main/g/gda-teams-server/gda-teams-server_0.2.9_amd64.deb
