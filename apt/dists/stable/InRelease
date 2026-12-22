@@ -4,27 +4,27 @@ Hash: SHA512
 Architectures: amd64
 Codename: stable
 Components: main
-Date: Mon, 21 Dec 2026 16:06:17 UTC
-Valid-Until: Sun, 21 Mar 2027 16:06:17 UTC
+Date: Tue, 22 Dec 2026 05:43:10 UTC
+Valid-Until: Mon, 22 Mar 2027 05:43:10 UTC
 Label: GDA Teams
 Origin: GDA Teams
 Suite: stable
 MD5Sum:
- 7f120bf4276cf060257027b32ac670f6             8504 main/binary-amd64/Packages
- 24ab16a56f36157057e61a320624fb34             2274 main/binary-amd64/Packages.gz
+ d4637c818115ebe8868ba9f0564c9f48            10630 main/binary-amd64/Packages
+ e45163030454508036e28b4e049d955a             2649 main/binary-amd64/Packages.gz
 SHA1:
- 9dad6bcd8de78b460c844b802d4720eace8df9b1             8504 main/binary-amd64/Packages
- 05f9e7199866c7bad65f5bb570439239086465ac             2274 main/binary-amd64/Packages.gz
+ dda30fe734abf1a6cb157d1c646320f1d2b87fce            10630 main/binary-amd64/Packages
+ f4a3b61fd18aa0e7b921a153f76f49d3244b22da             2649 main/binary-amd64/Packages.gz
 SHA256:
- 6507195e3c81c711897a71931cc516102500e92a9e8c71c5e5a6b49c866e3ceb             8504 main/binary-amd64/Packages
- ca91eafca8386cdf1616c916071afc127ff35b5fc981e522492d36f8ae0f9dde             2274 main/binary-amd64/Packages.gz
+ f49c3c5273ed7214bb8272d6ecd642fbe91b00979fd8569aabc6b29827f82859            10630 main/binary-amd64/Packages
+ 7641c8eaeeaf4c138ce497944c901376227b3c3ce2befd53896d0f7fdc671278             2649 main/binary-amd64/Packages.gz
 SHA512:
- 2cf9e63986956a5cc4d510a8d219f989435e6a6e1e72686b8cca9a3c5c5d012544dbe811b999ccfc70165dde1297abb8ff8c17d4237743f688e8256698c38bb7             8504 main/binary-amd64/Packages
- b41d5dbc8bfabb3b48e8cf083a8459e90a9b73f7d359ae7f56b9ad6e556093d5d0a8c3a2199b8df49a818a0121b06420f32a02cc804b5f5e720ed537d4ce2130             2274 main/binary-amd64/Packages.gz
+ a091f1e588f3373f3ae427a5ded1365d58dd0288b528158eed3d96b1407c7d5ccb0522b7d16008266eb227ded111a5114acca318f58b1c31b33b8b25945ddb01            10630 main/binary-amd64/Packages
+ 8392784ae5745677fe00beb43edd563491f2a0906e695a5080532cb48901d4e325fb303058c63526f8d544df7c60e64eb77aee73822353ab80af2564631961c5             2649 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQTlTZJlrnMNfD2XCyTkbUdTTkZ48QUCaylOeQAKCRDkbUdTTkZ4
-8SMQAQDUXKDYZkZZ94d/zvEXecfCq9iCENKWnsUwKSSdpbUBYwD/VaGvDWfEOyp2
-5tTY7OZpfsfIz34YXkI+ff//AqwKmwo=
-=SDK5
+iHUEARYKAB0WIQTlTZJlrnMNfD2XCyTkbUdTTkZ48QUCayoN7gAKCRDkbUdTTkZ4
+8f+0AP0XSEazCa0e7snPx37KZnNasRUjQvnFTRXN+VX6+/88XQEAuYSVumM3lcpJ
+Ua7+qzx2d7ToQKgpE10EZvCo5qyBtQ8=
+=51r+
 -----END PGP SIGNATURE-----
