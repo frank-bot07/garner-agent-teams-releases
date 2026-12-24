@@ -1,20 +1,20 @@
 Architectures: amd64
 Codename: stable
 Components: main
-Date: Thu, 24 Dec 2026 08:55:44 UTC
-Valid-Until: Wed, 24 Mar 2027 08:55:44 UTC
+Date: Thu, 24 Dec 2026 22:28:56 UTC
+Valid-Until: Wed, 24 Mar 2027 22:28:56 UTC
 Label: GDA Teams
 Origin: GDA Teams
 Suite: stable
 MD5Sum:
- 02cebf67d45e585c6e08b4f2cc27fccd            23394 main/binary-amd64/Packages
- 995fe605d318d2a51a0c03daef1c908e             4873 main/binary-amd64/Packages.gz
+ 3aa7381d5088a027d139e31c6dc6d831            25524 main/binary-amd64/Packages
+ ac92ca1cfac26c92529d87955eeadef9             5227 main/binary-amd64/Packages.gz
 SHA1:
- 66e20eb16f6629816c23029bffe57a699c58b26a            23394 main/binary-amd64/Packages
- 78c4d3fb673ddde2fd8c7c7db31f2e429a1c5a26             4873 main/binary-amd64/Packages.gz
+ ef415d544d790663dce8050f2fa99a502b9c02d5            25524 main/binary-amd64/Packages
+ 6a2512edc42d6a5255937b86c27cf1cef1390f04             5227 main/binary-amd64/Packages.gz
 SHA256:
- 7d58fd6a91338a5dd9e9fcff1e155bbabad3e11414c43c34339f3e1eb6ff9a2a            23394 main/binary-amd64/Packages
- a5fedd240ecd2cf80e65ab65fc874336273a6487ddb7f46c353976d71af25983             4873 main/binary-amd64/Packages.gz
+ a2c14d5453b98b8af7bfca388fbebf0a94a7c9b811ae0f352cab537f335f9a90            25524 main/binary-amd64/Packages
+ 26efed4e628517314acfedccabc311f4d80a7926aef88b6b072681d5912949c9             5227 main/binary-amd64/Packages.gz
 SHA512:
- ac2e0b473cd480d96222e69da1528e681ec5c24f2e188464954cec1061d485e42ce161d78068e065fd734f398315c792b074cac22102ca50d8b1fac6458cba40            23394 main/binary-amd64/Packages
- 15418eacd05181a25052d0ed44e431b90ebf15a71dee1fdacf15dcb2a48e58035d838844d983014dbc8488e579afa1ba1cb5d9c8150a2e028016cc77b36b00de             4873 main/binary-amd64/Packages.gz
+ ac2292e47bf8c7a421b3a84c50ce57b7bb2cdebbd58f8bf871afd1d72530f5dc1d81a07092951697259a84e86521a8925818b0f9c76e7d9e37bce8a9090ce1d9            25524 main/binary-amd64/Packages
+ 2ffc91aaa84f072df4c601d04706fedfec92724b3c5c49f753bf526b9bf3563d9e0c0872a07bc4318e0398d0e0007e4eddf22e50bac5ba0a50662c542a2603ef             5227 main/binary-amd64/Packages.gz
