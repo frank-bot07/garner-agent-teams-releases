@@ -66,6 +66,28 @@ Description: GDA Teams apt repository: its source and signing key
 
 Package: gda-teams-common
 Architecture: all
+Version: 0.2.13
+Multi-Arch: foreign
+Priority: optional
+Section: admin
+Maintainer: GDA Teams <frank-bot07@users.noreply.github.com>
+Installed-Size: 3
+Replaces: gda-teams-server
+Filename: pool/main/g/gda-teams-common/gda-teams-common_0.2.13_all.deb
+Size: 2760
+MD5sum: 8c5bedd476faa98261c236987a228bd0
+SHA1: 4747970d2752f163a5ddfe5898ab5eab129f7de5
+SHA256: 8c139f2014fe25d069bb213aad18dac6ce1dd7c767534ec51610c68a6d073acd
+SHA512: b347d7b6b300c5dec481991ca17c273dd9584c518b62ea239f785a2e69b27868da2be9161da221c34ebf8bff823664259e0e056d84ef90dd9f371c39e1e0acd4
+Homepage: https://github.com/frank-bot07/garner-agent-teams-releases
+Description: GDA Teams apt repository: its source and signing key
+ Adds the GDA Teams apt repository (/etc/apt/sources.list.d/gda-teams.sources),
+ checked against its own key (/etc/apt/keyrings/gda-teams.gpg), so apt and the Software
+ Updater offer new versions of gda-teams-server and gda-teams-desktop.
+ Installs nothing else. Purge it to remove the repository.
+
+Package: gda-teams-common
+Architecture: all
 Version: 0.2.1
 Multi-Arch: foreign
 Priority: optional
@@ -321,6 +343,28 @@ MD5sum: a4489339bcf143026d770e8fd9643342
 SHA1: 0e1db904cb5d4fb114731b35be3e6eaeac3816ae
 SHA256: 2bde0b9cc0ad9eae8544929047ca0901054baf442fe2aa6057d7395b67689cf7
 SHA512: daa875e77a06c1bb9a3bc063db068989cb30ea0d69f384166151f16cfa086eb16ad409255bdce7c89bae00d62f70c75ce746400706f3a1e4bb6009455477ac10
+Homepage: https://github.com/frank-bot07/garner-agent-teams-releases
+Description: GDA Teams server: teams of AI agents, each in its own workspace
+ Runs GDA Teams as a systemd service (gda-teams.service) on 127.0.0.1:47120.
+ Every agent works inside a bubblewrap sandbox; secrets are encrypted with
+ a systemd credential sealed to this machine. Ships its own Node.js.
+ Updates never install on their own: App Settings says when one is out.
+
+Package: gda-teams-server
+Architecture: amd64
+Version: 0.2.13
+Priority: optional
+Section: net
+Maintainer: GDA Teams <frank-bot07@users.noreply.github.com>
+Installed-Size: 139188
+Depends: bubblewrap, systemd (>= 250), openssl, gpgv, gda-teams-common
+Recommends: apparmor
+Filename: pool/main/g/gda-teams-server/gda-teams-server_0.2.13_amd64.deb
+Size: 35011980
+MD5sum: b5ae000cd098cbd7902975b3633f8f90
+SHA1: db2b5300f94fdd54fb0c5f0642a6f008a7cdc557
+SHA256: f6602098268f1bf6e7c219d0e9d0647ad00db55f444895829dfe2f3a372808a0
+SHA512: 7332730e4663757f00cef2977f83cdd946603b87a52fdce67590ec8c7ac5c2b77fc5eff6c112779ee6b7985321adcd84702641a2a68f4ebd858944b1ea3880b9
 Homepage: https://github.com/frank-bot07/garner-agent-teams-releases
 Description: GDA Teams server: teams of AI agents, each in its own workspace
  Runs GDA Teams as a systemd service (gda-teams.service) on 127.0.0.1:47120.
